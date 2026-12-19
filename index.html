@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Aleena ♡ | Sweet Seventeen</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffe1ee, #ffaad0);
+    color: #a12b68;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 35px 25px;
+    border-radius: 30px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 15px 40px #e45b9a55;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 8vw, 50px);
+    color: #d63384;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+input {
+    padding: 15px;
+    border-radius: 15px;
+    border: 2px solid pink;
+    text-align: center;
+    font-size: 20px;
+    width: 80%;
+    max-width: 250px;
+}
+
+button {
+    background: linear-gradient(45deg, #ff4081, #ff80ab);
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.hidden {
+    display: none;
+}
+
+.age {
+    font-size: 85px;
+    font-weight: bold;
+    color: #ff4081;
+}
+
+.letter {
+    background: #fff0f6;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+#confetti {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.heart {
+    font-size: 35px;
+    animation: float 3s infinite alternate;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-15px);
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        padding: 25px 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="confetti"></canvas>
+
+<!-- PASSWORD PAGE -->
+
+<div class="container" id="passwordPage">
+    <div class="card">
+
+        <div class="heart">💗</div>
+
+        <h1>Psst, Aleena! ♡</h1>
+
+        <p>
+            A little birthday surprise is waiting
+            for you, Prhaku! 🎀
+        </p>
+
+        <p>Enter the secret birthday password!</p>
+
+        <input
+            type="password"
+            id="password"
+            placeholder="••••"
+            maxlength="4"
+            inputmode="numeric"
+        >
+
+        <br>
+
+        <button onclick="unlock()">
+            Unlock My Surprise ✨
+        </button>
+
+        <p id="error" style="color:red;"></p>
+
+    </div>
+</div>
+
+
+<!-- BIRTHDAY PAGE -->
+
+<div class="container hidden" id="birthdayPage">
+    <div class="card">
+
+        <div class="heart">💗 🌸 💗</div>
+
+        <h1>Happy Birthday, Aleena! 🎂</h1>
+
+        <div class="age">17</div>
+
+        <h2>Sweet Seventeen 🎀</h2>
+
+        <p>
+            To my bestie, my Prhaku,
+            my forever favourite person! 💕
+        </p>
+
+        <p>
+            You're officially 17!
+            May your life be filled with
+            happiness, laughter, good grades,
+            beautiful memories and endless love.
+        </p>
+
+        <button onclick="openLetter()">
+            Open Your Birthday Letter 💌
+        </button>
+
+    </div>
+</div>
+
+
+<!-- BIRTHDAY LETTER -->
+
+<div class="container hidden" id="letterPage">
+    <div class="card">
+
+        <h1>Dear Prhaku 💗</h1>
+
+        <div class="letter">
+
+            <p>
+                Happiest 17th Birthday,
+                my Aleena! 🎀
+            </p>
+
+            <p>
+                I honestly don't know how to explain
+                how special you are to me.
+            </p>
+
+            <p>
+                You're not just my best friend.
+                You're someone who makes ordinary
+                moments unforgettable.
+            </p>
+
+            <p>
+                From our random conversations
+                to our endless laughter,
+                every memory with you
+                means so much to me.
+            </p>
+
+            <p>
+                I hope your 17th year brings
+                you everything your beautiful
+                heart wishes for.
+            </p>
+
+            <p>
+                Never stop smiling,
+                never stop dreaming,
+                and never forget how
